@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jannatul Ferdous Onty | Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="navbar">
+    <div class="nav-content">
+      <span class="logo">J. Onty</span>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="hero">
+    <h1>Jannatul Ferdous Onty</h1>
+    <p class="tagline">A software engineering student with a big mindset.</p>
+    <a href="#contact" class="btn-primary">Get in Touch</a>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section class="section" id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <div class="about-img">
+        <img src="images/profile.jpg" alt="Jannatul Ferdous Onty" />
+      </div>
+      <div class="about-text">
+        <p>
+          I'm a software engineering student with a multi-dimensional mindset — part
+          developer, part business thinker. I enjoy taking part in business idea
+          competitions, case competitions, and building projects that turn ideas into
+          something real and showcase-worthy.
+        </p>
+        <p>
+          Outside of academics and tech, I love singing, dancing, drawing, and cooking —
+          creativity is something I carry into everything I build.
+        </p>
+        <div class="languages">
+          <h3>Languages</h3>
+          <div class="tag-list">
+            <span class="tag">Bangla</span>
+            <span class="tag">English</span>
+            <span class="tag">Hindi</span>
+            <span class="tag">Korean (Basics)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education Section ===== -->
+  <section class="section section-alt" id="education">
+    <h2>Education</h2>
+    <div class="education-list">
+      <div class="edu-card">
+        <h3>Daffodil International University</h3>
+        <p class="edu-role">B.Sc. in Software Engineering</p>
+        <p class="edu-detail">Average CGPA: 3.43 (6th Semester)</p>
+      </div>
+      <div class="edu-card">
+        <h3>Govt. Edward College</h3>
+        <p class="edu-role">Higher Secondary Certificate (HSC)</p>
+        <p class="edu-detail">GPA: 4.67</p>
+      </div>
+      <div class="edu-card">
+        <h3>Pabna Collectorate Model School and College</h3>
+        <p class="edu-role">Secondary School Certificate (SSC)</p>
+        <p class="edu-detail">GPA: 5.00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section class="section" id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><h3>HTML</h3><p>Semantic elements, forms, links, images, lists and tables.</p></div>
+      <div class="skill-card"><h3>CSS</h3><p>Box model, spacing, borders, Flexbox, hover effects and responsive design.</p></div>
+      <div class="skill-card"><h3>JavaScript</h3><p>Variables, functions, events, form handling and DOM manipulation.</p></div>
+      <div class="skill-card"><h3>Java</h3><p>Core programming concepts and object-oriented basics.</p></div>
+      <div class="skill-card"><h3>Node.js</h3><p>Basics of server-side JavaScript.</p></div>
+      <div class="skill-card"><h3>SQL</h3><p>Writing queries and working with relational databases.</p></div>
+      <div class="skill-card"><h3>C</h3><p>Foundational procedural programming.</p></div>
+      <div class="skill-card"><h3>Python (Basics)</h3><p>Fundamentals of Python programming.</p></div>
+      <div class="skill-card"><h3>JSON</h3><p>Structuring and handling data for web applications.</p></div>
+      <div class="skill-card"><h3>Case Solving</h3><p>Business case analysis and idea/case competitions.</p></div>
+    </div>
+  </section>
+
+  
+
+  <!-- ===== Contact Section ===== -->
+  <section class="section" id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <p>You can use this form to send me a message.</p>
+        <p>Email: ferdous242-35-629@diu.edu.bd</p>
+      </div>
+
+      <form id="contact-form" action="https://formsubmit.co/ajax/ferdous242-35-629@diu.edu.bd" method="POST">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Jannatul Ferdous Onty. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
